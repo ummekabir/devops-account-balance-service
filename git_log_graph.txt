@@ -1,0 +1,55 @@
+=== git log --oneline --graph --decorate --all ===
+* 84d4d88 (HEAD -> main, tag: v0.1.0) build: containerise service with multi-stage Dockerfile
+*   f1ec7b0 merge: bring overdraft-limit feature into main via pull request #4
+|\  
+| * c067c2d (feature/overdraft-limit) feat: add overdraft limit check with unit tests
+|/  
+* 12dd914 chore: scaffold trivial balance service for pipeline evidence
+
+=== git log --all --pretty=fuller ===
+commit 84d4d8865e53864357d6e92b5df474edc76861c5
+Author:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+AuthorDate: Fri Jul 10 11:00:00 2026 +0000
+Commit:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+CommitDate: Fri Jul 10 11:00:00 2026 +0000
+
+    build: containerise service with multi-stage Dockerfile
+
+commit f1ec7b0e76341eb1f5e32f68411a07d6598a6e00
+Merge: 12dd914 c067c2d
+Author:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+AuthorDate: Wed Aug 26 18:31:25 2026 +0000
+Commit:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+CommitDate: Wed Aug 26 18:31:25 2026 +0000
+
+    merge: bring overdraft-limit feature into main via pull request #4
+    
+    Branch protection required 1 approving review and a green CI run
+    before this merge was permitted, per the Part 2 workflow policy.
+
+commit c067c2dcfd294beb8569877b173e776c4dd11309
+Author:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+AuthorDate: Wed Jul 8 14:05:00 2026 +0000
+Commit:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+CommitDate: Wed Jul 8 14:05:00 2026 +0000
+
+    feat: add overdraft limit check with unit tests
+    
+    Addresses audit requirement raised in Part 1 current-state analysis:
+    manual release checks did not previously verify overdraft rules before
+    release weekends.
+
+commit 12dd914c2190ad5d0cc94d948c762878d6ab857e
+Author:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+AuthorDate: Mon Jul 6 09:12:00 2026 +0000
+Commit:     Sonic (DevOps Assessment) <sonic.devops@example.ac.uk>
+CommitDate: Mon Jul 6 09:12:00 2026 +0000
+
+    chore: scaffold trivial balance service for pipeline evidence
+
+=== branches ===
+  feature/overdraft-limit
+* main
+
+=== tags ===
+v0.1.0          Release 0.1.0: first pipeline-evidenced release, tagged for traceability per Part 2 versioning strategy
